@@ -60,6 +60,9 @@ jobs:
   e2e-test:
     name: e2e Tests
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ./cypress
     steps:
       - name: Checkout
         uses: actions/checkout@v4
